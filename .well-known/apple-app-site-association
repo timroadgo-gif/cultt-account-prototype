@@ -1,0 +1,51 @@
+{
+    "applinks": {
+        "apps": [],
+        "details": [
+            {
+                "appIDs": [
+                    "2QFKYN6SXU.com.thecultt.thecultt"
+                ],
+                "components": [
+                    {
+                        "/": "/catalog/*",
+                        "comment": "Категории каталога, новинки, спецпредложение"
+                    },
+                    {
+                        "/": "/brands/*",
+                        "comment": "Страницы брендов"
+                    },
+                    {
+                        "/": "/product/*",
+                        "comment": "Карточка товара по артикулу"
+                    },
+                    {
+                        "/": "/selections/sell/*",
+                        "exclude": true,
+                        "comment": "Подборка продажи — оставить в браузере"
+                    },
+                    {
+                        "/": "/selections/*",
+                        "comment": "Подборка по ID"
+                    },
+                    {
+                        "/": "/sell-create",
+                        "comment": "Таб Продать"
+                    },
+                    {
+                        "/": "/concierge",
+                        "comment": "Консьерж-сервис"
+                    },
+                    {
+                        "/": "/cabinet/favorites",
+                        "comment": "Таб Избранное"
+                    },
+                    {
+                        "/": "/favorites/*",
+                        "comment": "Публичные избранные по wishlistLink"
+                    }
+                ]
+            }
+        ]
+    }
+}

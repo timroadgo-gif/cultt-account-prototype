@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fcabinet\u002Fhistory\u002F[uuid]","\u002Fcabinet\u002Fsells\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
